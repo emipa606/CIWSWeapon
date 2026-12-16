@@ -1,73 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 九毫米鲁格弹 -->
-  <Bullet_9mmluge.label>九毫米鲁格弹</Bullet_9mmluge.label>
-  <!-- EN: 七点六二毫米狙击弹 -->
-  <Bullet_Dbp53A.label>七点六二毫米狙击弹</Bullet_Dbp53A.label>
-  <!-- EN: 三十五毫米榴弹 -->
-  <Bullet_DFS87A.label>三十五毫米榴弹</Bullet_DFS87A.label>
-  <!-- EN: 八十毫米火箭弹 -->
-  <Bullet_Huojiandan.label>八十毫米火箭弹</Bullet_Huojiandan.label>
-  <!-- EN: 七点六二毫米M1943中间型步枪弹 -->
-  <Bullet_M1943A.label>七点六二毫米M1943中间型步枪弹</Bullet_M1943A.label>
-  <!-- EN: 铁砂 -->
-  <Bullet_TieSha.label>铁砂</Bullet_TieSha.label>
-  <!-- EN: 格洛克18C -->
-  <Gun_CIWS_G18C.label>格洛克18C</Gun_CIWS_G18C.label>
-  <!-- EN: 格洛克18C手枪，一款优秀的自动手枪，拥有自动射击功能。 -->
-  <Gun_CIWS_G18C.description>格洛克18C手枪，一款优秀的自动手枪，拥有自动射击功能。</Gun_CIWS_G18C.description>
+  <!-- EN: 9mm luger -->
+  <Bullet_9mmluge.label>9mm luger</Bullet_9mmluge.label>
+  <!-- EN: 7.62 mm sniper round -->
+  <Bullet_Dbp53A.label>7.62 mm sniper round</Bullet_Dbp53A.label>
+  <!-- EN: 35-millimeter grenade -->
+  <Bullet_DFS87A.label>35-millimeter grenade</Bullet_DFS87A.label>
+  <!-- EN: 80mm rocket -->
+  <Bullet_Huojiandan.label>80mm rocket</Bullet_Huojiandan.label>
+  <!-- EN: M43 bullet -->
+  <Bullet_M1943A.label>M43 bullet</Bullet_M1943A.label>
+  <!-- EN: Iron Sand -->
+  <Bullet_TieSha.label>Iron Sand</Bullet_TieSha.label>
+  <!-- EN: Glock 18C -->
+  <Gun_CIWS_G18C.label>Glock 18C</Gun_CIWS_G18C.label>
+  <!-- EN: Glock 18C pistol, an excellent automatic pistol, has automatic shooting function. -->
+  <Gun_CIWS_G18C.description>Glock 18C pistol, an excellent automatic pistol, has automatic shooting function.</Gun_CIWS_G18C.description>
   <!-- EN: grip -->
   <Gun_CIWS_G18C.tools.grip.label>grip</Gun_CIWS_G18C.tools.grip.label>
   <!-- EN: barrel -->
   <Gun_CIWS_G18C.tools.barrel.label>barrel</Gun_CIWS_G18C.tools.barrel.label>
-  <!-- EN: 格洛克18C -->
-  <Gun_CIWS_G18C.verbs.Verb_Shoot.label>格洛克18C</Gun_CIWS_G18C.verbs.Verb_Shoot.label>
-  <!-- EN: PF89A火箭筒 -->
-  <Gun_CIWS_PF89A.label>PF89A火箭筒</Gun_CIWS_PF89A.label>
-  <!-- EN: PF89A式单兵火箭筒。 -->
-  <Gun_CIWS_PF89A.description>PF89A式单兵火箭筒。</Gun_CIWS_PF89A.description>
+  <!-- EN: Glock 18C -->
+  <Gun_CIWS_G18C.verbs.Verb_Shoot.label>Glock 18C</Gun_CIWS_G18C.verbs.Verb_Shoot.label>
+  <!-- EN: PF89A rocket -->
+  <Gun_CIWS_PF89A.label>PF89A rocket</Gun_CIWS_PF89A.label>
+  <!-- EN: PF89A type individual rocket launcher. -->
+  <Gun_CIWS_PF89A.description>PF89A type individual rocket launcher.</Gun_CIWS_PF89A.description>
   <!-- EN: barrel -->
   <Gun_CIWS_PF89A.tools.barrel.label>barrel</Gun_CIWS_PF89A.tools.barrel.label>
-  <!-- EN: PF89A火箭筒 -->
-  <Gun_CIWS_PF89A.verbs.Verb_Shoot.label>PF89A火箭筒</Gun_CIWS_PF89A.verbs.Verb_Shoot.label>
-  <!-- EN: 八五式狙击步枪 -->
-  <Gun_QBU85A.label>八五式狙击步枪</Gun_QBU85A.label>
-  <!-- EN: 中国生产的85式狙击步枪，由79式狙击步枪改进而来。 -->
-  <Gun_QBU85A.description>中国生产的85式狙击步枪，由79式狙击步枪改进而来。</Gun_QBU85A.description>
+  <!-- EN: PF89A rocket -->
+  <Gun_CIWS_PF89A.verbs.Verb_Shoot.label>PF89A rocket</Gun_CIWS_PF89A.verbs.Verb_Shoot.label>
+  <!-- EN: 85 type sniper rifle -->
+  <Gun_QBU85A.label>85 type sniper rifle</Gun_QBU85A.label>
+  <!-- EN: The 85 type sniper rifle produced in China is improved by the type 79 sniper rifle. -->
+  <Gun_QBU85A.description>The 85 type sniper rifle produced in China is improved by the type 79 sniper rifle.</Gun_QBU85A.description>
   <!-- EN: stock -->
   <Gun_QBU85A.tools.stock.label>stock</Gun_QBU85A.tools.stock.label>
   <!-- EN: barrel -->
   <Gun_QBU85A.tools.barrel.label>barrel</Gun_QBU85A.tools.barrel.label>
-  <!-- EN: 八五式狙击步枪 -->
-  <Gun_QBU85A.verbs.Verb_Shoot.label>八五式狙击步枪</Gun_QBU85A.verbs.Verb_Shoot.label>
-  <!-- EN: 八一杠一式自动步枪 -->
-  <Gun_QBZ81A.label>八一杠一式自动步枪</Gun_QBZ81A.label>
-  <!-- EN: 中国生产的一款精度好、动作可靠、操作维护简便的自动步枪。 -->
-  <Gun_QBZ81A.description>中国生产的一款精度好、动作可靠、操作维护简便的自动步枪。</Gun_QBZ81A.description>
+  <!-- EN: 85 type sniper rifle -->
+  <Gun_QBU85A.verbs.Verb_Shoot.label>85 type sniper rifle</Gun_QBU85A.verbs.Verb_Shoot.label>
+  <!-- EN: 81-1 type automatic rifle -->
+  <Gun_QBZ81A.label>81-1 type automatic rifle</Gun_QBZ81A.label>
+  <!-- EN: An automatic rifle with good precision, reliable action and easy operation and maintenance in China. -->
+  <Gun_QBZ81A.description>An automatic rifle with good precision, reliable action and easy operation and maintenance in China.</Gun_QBZ81A.description>
   <!-- EN: stock -->
   <Gun_QBZ81A.tools.stock.label>stock</Gun_QBZ81A.tools.stock.label>
   <!-- EN: barrel -->
   <Gun_QBZ81A.tools.barrel.label>barrel</Gun_QBZ81A.tools.barrel.label>
-  <!-- EN: 八一杠一式自动步枪 -->
-  <Gun_QBZ81A.verbs.Verb_Shoot.label>八一杠一式自动步枪</Gun_QBZ81A.verbs.Verb_Shoot.label>
-  <!-- EN: 11式狙击榴弹发射器 -->
-  <Gun_QLU11A.label>11式狙击榴弹发射器</Gun_QLU11A.label>
-  <!-- EN: 11式狙击榴弹发射器是中国北方工业集团公司研制的一型榴弹发射器。11式狙击榴弹发射器可发射35毫米榴弹，攻击简易攻势和轻型装甲目标，是步兵的作战装备。 -->
-  <Gun_QLU11A.description>11式狙击榴弹发射器是中国北方工业集团公司研制的一型榴弹发射器。11式狙击榴弹发射器可发射35毫米榴弹，攻击简易攻势和轻型装甲目标，是步兵的作战装备。</Gun_QLU11A.description>
+  <!-- EN: 81-1 type automatic rifle -->
+  <Gun_QBZ81A.verbs.Verb_Shoot.label>81-1 type automatic rifle</Gun_QBZ81A.verbs.Verb_Shoot.label>
+  <!-- EN: Type 11 Sniper Grenade Launcher -->
+  <Gun_QLU11A.label>Type 11 Sniper Grenade Launcher</Gun_QLU11A.label>
+  <!-- EN: The Type 11 Sniper Grenade Launcher is a grenade launcher developed by China North Industries Group Corporation. The Type 11 Sniper Grenade Launcher fires 35-millimeter grenades to engage improvised fortifications and lightly armored targets, and serves as combat equipment for infantry. -->
+  <Gun_QLU11A.description>The Type 11 Sniper Grenade Launcher is a grenade launcher developed by China North Industries Group Corporation. The Type 11 Sniper Grenade Launcher fires 35-millimeter grenades to engage improvised fortifications and lightly armored targets, and serves as combat equipment for infantry.</Gun_QLU11A.description>
   <!-- EN: stock -->
   <Gun_QLU11A.tools.stock.label>stock</Gun_QLU11A.tools.stock.label>
   <!-- EN: barrel -->
   <Gun_QLU11A.tools.barrel.label>barrel</Gun_QLU11A.tools.barrel.label>
-  <!-- EN: 11式狙击榴弹发射器 -->
-  <Gun_QLU11A.verbs.Verb_Shoot.label>11式狙击榴弹发射器</Gun_QLU11A.verbs.Verb_Shoot.label>
-  <!-- EN: 土制猎枪 -->
-  <Gun_TuZhiLieQiang.label>土制猎枪</Gun_TuZhiLieQiang.label>
-  <!-- EN: 简单制作的猎枪，比霰弹枪杀伤力更强，射程更短，适合前期消灭任何胆敢近身的敌人，感谢箱兔小姐姐的贴图支持。 -->
-  <Gun_TuZhiLieQiang.description>简单制作的猎枪，比霰弹枪杀伤力更强，射程更短，适合前期消灭任何胆敢近身的敌人，感谢箱兔小姐姐的贴图支持。</Gun_TuZhiLieQiang.description>
+  <!-- EN: Type 11 Sniper Grenade Launcher -->
+  <Gun_QLU11A.verbs.Verb_Shoot.label>Type 11 Sniper Grenade Launcher</Gun_QLU11A.verbs.Verb_Shoot.label>
+  <!-- EN: Homemade Shotgun -->
+  <Gun_TuZhiLieQiang.label>Homemade Shotgun</Gun_TuZhiLieQiang.label>
+  <!-- EN: A simple shotgun that deals more damage than a standard shotgun but has a shorter range. It’s ideal for taking out any enemies that dare to get up close in the early game. Thanks to Miss Xiangtu for providing the textures. -->
+  <Gun_TuZhiLieQiang.description>A simple shotgun that deals more damage than a standard shotgun but has a shorter range. It’s ideal for taking out any enemies that dare to get up close in the early game. Thanks to Miss Xiangtu for providing the textures.</Gun_TuZhiLieQiang.description>
   <!-- EN: stock -->
   <Gun_TuZhiLieQiang.tools.stock.label>stock</Gun_TuZhiLieQiang.tools.stock.label>
   <!-- EN: barrel -->
   <Gun_TuZhiLieQiang.tools.barrel.label>barrel</Gun_TuZhiLieQiang.tools.barrel.label>
-  <!-- EN: 土制猎枪 -->
-  <Gun_TuZhiLieQiang.verbs.Verb_Shoot.label>土制猎枪</Gun_TuZhiLieQiang.verbs.Verb_Shoot.label>
+  <!-- EN: Homemade Shotgun -->
+  <Gun_TuZhiLieQiang.verbs.Verb_Shoot.label>Homemade Shotgun</Gun_TuZhiLieQiang.verbs.Verb_Shoot.label>
 </LanguageData>

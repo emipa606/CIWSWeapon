@@ -2,9 +2,9 @@
 <Defs>
   <RecipeDef>
     <defName>MakeTuZhiLieQiang</defName>
-    <label>制作土制猎枪</label>
-    <description>土法制造的猎枪，应急情况下可堪一用。</description>
-    <jobString>制作中。</jobString>
+    <label>Craft a Homemade Shotgun</label>
+    <description>A makeshift shotgun that can be useful in a pinch.</description>
+    <jobString>In progress.</jobString>
     <workAmount>2000</workAmount>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>

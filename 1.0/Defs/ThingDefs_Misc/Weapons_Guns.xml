@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_TieSha</defName>
-    <label>铁砂</label>
+    <label>Iron Sand</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Shotgun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -15,8 +15,8 @@
   </ThingDef>
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_TuZhiLieQiang</defName>
-    <label>土制猎枪</label>
-    <description>简单制作的猎枪，比霰弹枪杀伤力更强，射程更短，适合前期消灭任何胆敢近身的敌人，感谢箱兔小姐姐的贴图支持。</description>
+    <label>Homemade Shotgun</label>
+    <description>A simple shotgun that deals more damage than a standard shotgun but has a shorter range. It’s ideal for taking out any enemies that dare to get up close in the early game. Thanks to Miss Xiangtu for providing the textures.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_TuZhiLieQiang</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -72,7 +72,7 @@
   <!-- ============================================================== -->
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_9mmluge</defName>
-    <label>九毫米鲁格弹</label>
+    <label>9mm luger</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -86,8 +86,8 @@
   </ThingDef>
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_CIWS_G18C</defName>
-    <label>格洛克18C</label>
-    <description>格洛克18C手枪，一款优秀的自动手枪，拥有自动射击功能。</description>
+    <label>Glock 18C</label>
+    <description>Glock 18C pistol, an excellent automatic pistol, has automatic shooting function.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_G18C</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -148,7 +148,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_Dbp87A</defName>
-    <label>五点八毫米钢芯弹</label>
+    <label>5.8 mm steel-core rounds</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -161,8 +161,8 @@
   </ThingDef>
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_QBU85A</defName>
-    <label>八五式狙击步枪</label>
-    <description>中国生产的85式狙击步枪，由79式狙击步枪改进而来。</description>
+    <label>85 type sniper rifle</label>
+    <description>The 85 type sniper rifle produced in China is improved by the type 79 sniper rifle.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_QBU85A</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -219,7 +219,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_M1943A</defName>
-    <label>七点六二毫米M1943中间型步枪弹</label>
+    <label>M43 bullet</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -232,8 +232,8 @@
   </ThingDef>
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_QBZ81A</defName>
-    <label>八一杠一式自动步枪</label>
-    <description>中国生产的一款精度好、动作可靠、操作维护简便的自动步枪。</description>
+    <label>81-1 type automatic rifle</label>
+    <description>An automatic rifle with good precision, reliable action and easy operation and maintenance in China.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_QBZ81A</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -305,7 +305,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_Huojiandan</defName>
-    <label>八十毫米火箭弹</label>
+    <label>80mm rocket</label>
     <graphicData>
       <texPath>Things/Projectile/InfernoCannonShot</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -321,12 +321,12 @@
   </ThingDef>
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_CIWS_PF89A</defName>
-    <label>PF89A火箭筒</label>
+    <label>PF89A rocket</label>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_PF89A</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <description>PF89A式单兵火箭筒。</description>
+    <description>PF89A type individual rocket launcher.</description>
     <statBases>
       <WorkToMake>120000</WorkToMake>
       <MarketValue>1500</MarketValue>
@@ -383,7 +383,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_Hedantou</defName>
-    <label>核弹头</label>
+    <label>Nuclear Warhead</label>
     <graphicData>
       <texPath>Things/Projectile/InfernoCannonShot</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -399,12 +399,12 @@
   </ThingDef>
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_CIWS_PF89N</defName>
-    <label>PF89N核火箭筒</label>
+    <label>PF89N Nuclear Rocket Launcher</label>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_PF89A</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <description>PF89N式单兵核火箭筒。</description>
+    <description>PF89N-type Individual Nuclear Rocket Launcher.</description>
     <statBases>
       <WorkToMake>120000</WorkToMake>
       <MarketValue>1200</MarketValue>
@@ -462,12 +462,12 @@
   </ThingDef>
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_CIWS_PF89NB</defName>
-    <label>PF89NB三重核火箭筒</label>
+    <label>PF89NB Triple-Core Rocket Launcher</label>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_PF89A</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <description>PF89NB式单兵三重核火箭筒。</description>
+    <description>PF89NB-type Individual Triple-Nuke Rocket Launcher.</description>
     <statBases>
       <WorkToMake>360000</WorkToMake>
       <MarketValue>1500</MarketValue>

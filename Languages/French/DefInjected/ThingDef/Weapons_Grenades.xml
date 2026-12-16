@@ -6,7 +6,6 @@
   <!-- EN: 造价低廉的手榴弹。 -->
   <CIWS_Type67GrenadeFrag.description>造价低廉的手榴弹。</CIWS_Type67GrenadeFrag.description>
   <!-- EN: 扔手榴弹 -->
-  <CIWS_Type67GrenadeFrag.verbs.0.label>扔手榴弹</CIWS_Type67GrenadeFrag.verbs.0.label>
   <!-- EN: 灭火手榴弹 -->
   <Proj_GrenadeMiehuo.label>灭火手榴弹</Proj_GrenadeMiehuo.label>
   <Proj_Type67GrenadeFrag.label>六七式木柄手榴弹</Proj_Type67GrenadeFrag.label>
@@ -14,5 +13,12 @@
   <!-- EN: 灭火手榴弹。 -->
   <Weapon_GrenadeMiehuo.description>灭火手榴弹。</Weapon_GrenadeMiehuo.description>
   <!-- EN: 投掷灭火手榴弹 -->
-  <Weapon_GrenadeMiehuo.verbs.0.label>投掷灭火手榴弹</Weapon_GrenadeMiehuo.verbs.0.label>
+  <!-- EN: Type 67 Wooden-Handled Grenade -->
+  <!-- EN: An inexpensive grenade. -->
+  <!-- EN: Throw a grenade -->
+  <CIWS_Type67GrenadeFrag.verbs.Throw_a_grenade.label>Lancer une grenade</CIWS_Type67GrenadeFrag.verbs.Throw_a_grenade.label>
+  <!-- EN: outfire grenade -->
+  <!-- EN: outfire grenade. -->
+  <!-- EN: throw outfire grenade. -->
+  <Weapon_GrenadeMiehuo.verbs.throw_outfire_grenade.label>Lancer une grenade incendiaire.</Weapon_GrenadeMiehuo.verbs.throw_outfire_grenade.label>
 </LanguageData>

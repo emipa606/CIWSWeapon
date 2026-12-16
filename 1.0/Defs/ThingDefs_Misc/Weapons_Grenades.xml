@@ -3,8 +3,8 @@
   <!-- ==================== Frag grenade ========================== -->
   <ThingDef ParentName="BaseMakeableGrenade">
     <defName>CIWS_Type67GrenadeFrag</defName>
-    <label>六七式木柄手榴弹</label>
-    <description>造价低廉的手榴弹。</description>
+    <label>Type 67 Wooden-Handled Grenade</label>
+    <description>An inexpensive grenade.</description>
     <tickerType>Normal</tickerType>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_Type67GrenadeFrag</texPath>
@@ -30,7 +30,7 @@
     </thingCategories>
     <verbs>
       <li>
-        <label>扔手榴弹</label>
+        <label>Throw a grenade</label>
         <verbClass>Verb_ShootOneUse</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <range>21.9</range>
@@ -51,7 +51,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseGrenadeProjectile">
     <defName>Proj_Type67GrenadeFrag</defName>
-    <label>六七式木柄手榴弹</label>
+    <label>Type 67 Wooden-Handled Grenade</label>
     <thingClass>Projectile_Explosive</thingClass>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/CIWS_Type67GrenadeFrag</texPath>
@@ -68,7 +68,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseGrenadeProjectile">
     <defName>Proj_GrenadeMiehuo</defName>
-    <label>灭火手榴弹</label>
+    <label>outfire grenade</label>
     <thingClass>Projectile_Explosive</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Grenade</texPath>
@@ -84,8 +84,8 @@
   </ThingDef>
   <ThingDef ParentName="BaseMakeableGrenade">
     <defName>Weapon_GrenadeMiehuo</defName>
-    <label>灭火手榴弹</label>
-    <description>灭火手榴弹。</description>
+    <label>outfire grenade</label>
+    <description>outfire grenade.</description>
     <tickerType>Normal</tickerType>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/GrenadeMiehuo</texPath>
@@ -112,7 +112,7 @@
     </thingCategories>
     <verbs>
       <li>
-        <label>投掷灭火手榴弹</label>
+        <label>throw outfire grenade.</label>
         <verbClass>Verb_LaunchProjectile</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <range>12.9</range>

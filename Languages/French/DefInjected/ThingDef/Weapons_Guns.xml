@@ -57,4 +57,22 @@
   <Gun_TuZhiLieQiang.tools.stock.label>stock</Gun_TuZhiLieQiang.tools.stock.label>
   <Gun_TuZhiLieQiang.tools.barrel.label>tonneau</Gun_TuZhiLieQiang.tools.barrel.label>
   <Gun_TuZhiLieQiang.verbs.Verb_Shoot.label>土制猎枪</Gun_TuZhiLieQiang.verbs.Verb_Shoot.label>
+  <!-- EN: 9mm luger -->
+  <!-- EN: 7.62 mm sniper round -->
+  <!-- EN: 35-millimeter grenade -->
+  <!-- EN: 80mm rocket -->
+  <!-- EN: M43 bullet -->
+  <!-- EN: Iron Sand -->
+  <!-- EN: Glock 18C -->
+  <!-- EN: Glock 18C pistol, an excellent automatic pistol, has automatic shooting function. -->
+  <!-- EN: PF89A rocket -->
+  <!-- EN: PF89A type individual rocket launcher. -->
+  <!-- EN: 85 type sniper rifle -->
+  <!-- EN: The 85 type sniper rifle produced in China is improved by the type 79 sniper rifle. -->
+  <!-- EN: 81-1 type automatic rifle -->
+  <!-- EN: An automatic rifle with good precision, reliable action and easy operation and maintenance in China. -->
+  <!-- EN: Type 11 Sniper Grenade Launcher -->
+  <!-- EN: The Type 11 Sniper Grenade Launcher is a grenade launcher developed by China North Industries Group Corporation. The Type 11 Sniper Grenade Launcher fires 35-millimeter grenades to engage improvised fortifications and lightly armored targets, and serves as combat equipment for infantry. -->
+  <!-- EN: Homemade Shotgun -->
+  <!-- EN: A simple shotgun that deals more damage than a standard shotgun but has a shorter range. It’s ideal for taking out any enemies that dare to get up close in the early game. Thanks to Miss Xiangtu for providing the textures. -->
 </LanguageData>

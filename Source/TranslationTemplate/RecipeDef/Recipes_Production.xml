@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 制作土制猎枪 -->
-  <MakeTuZhiLieQiang.label>制作土制猎枪</MakeTuZhiLieQiang.label>
-  <!-- EN: 土法制造的猎枪，应急情况下可堪一用。 -->
-  <MakeTuZhiLieQiang.description>土法制造的猎枪，应急情况下可堪一用。</MakeTuZhiLieQiang.description>
-  <!-- EN: 制作中。 -->
-  <MakeTuZhiLieQiang.jobString>制作中。</MakeTuZhiLieQiang.jobString>
+  <!-- EN: Craft a Homemade Shotgun -->
+  <MakeTuZhiLieQiang.label>Craft a Homemade Shotgun</MakeTuZhiLieQiang.label>
+  <!-- EN: A makeshift shotgun that can be useful in a pinch. -->
+  <MakeTuZhiLieQiang.description>A makeshift shotgun that can be useful in a pinch.</MakeTuZhiLieQiang.description>
+  <!-- EN: In progress. -->
+  <MakeTuZhiLieQiang.jobString>In progress.</MakeTuZhiLieQiang.jobString>
 </LanguageData>
